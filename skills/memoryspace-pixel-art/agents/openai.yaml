@@ -1,0 +1,4 @@
+interface:
+  display_name: "MemorySpace 像素物件"
+  short_description: "把照片或文字记忆画成粗像素物件和人物，保留独特细节与配色"
+  default_prompt: "$memoryspace-pixel-art 把儿时的收音机画成像素物件，保留右侧橘红旋钮。"
